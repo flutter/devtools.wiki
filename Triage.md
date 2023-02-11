@@ -1,5 +1,3 @@
-# DevTools Issue Triage
-
 ## The Process
 
 If you are the devtools triage rotation on-call, you are expected to triage issues that appeared/updated during the week (it is ok to triage all of them at the end of the week).
