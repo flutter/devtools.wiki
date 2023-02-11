@@ -16,7 +16,6 @@ For each new issue that comes in, perform all of these tasks that apply:
 * Add label “fix it friday” if the issue should be fixed and looks easy to fix
 * Add to project [go/dart-devtools-ux-issues](https://github.com/orgs/flutter/projects/54/settings) if the issue is cross-screen issue
 
-
 ### Prioritize the issue. Follow the prioritization rubric [here](https://github.com/flutter/flutter/wiki/Issue-hygiene#priorities). In summary, the priorities are as follows:
 * P0 - "The world is on fire." These are rare, normally there should be zero.
 * P1 - Deserves immediate attention (blocking a top tier customer, critical infra issue).
@@ -27,3 +26,10 @@ For each new issue that comes in, perform all of these tasks that apply:
 * P6 - valid issues that are unlikely to ever be worked on
 
 Tag the area owner in a comment if the issue requires specific expertise. Assign to an owner if the issue is a work in process or if the issue needs immediate / almost-immediate attention (P0, P1, P2).
+
+## Related Flutter Issues
+
+flutter/flutter issues relating to DevTools:
+https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3A%22d%3A+devtools%22+++no%3Amilestone+ 
+
+Ping the chat “DevTools” about issues marked “severe: …” or “P0”. 
