@@ -27,4 +27,4 @@ Tag the area owner in a comment if the issue requires specific expertise. Assign
 flutter/flutter issues relating to DevTools:
 https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3A%22d%3A+devtools%22+++no%3Amilestone+ 
 
-Ping the chat “DevTools” about issues marked “severe: …” or “P0”. 
+Ping the [hackers-devtools](https://discord.com/channels/608014603317936148/1106667330093723668) discord channel about issues marked “severe: …” or “P0”. 
